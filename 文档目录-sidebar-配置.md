@@ -55,4 +55,4 @@ sidebar:
 
 ## 预览
 
-![undefined](https://intranetproxy.alipay.com/skylark/lark/0/2019/png/115236/1560478193138-d52d22f1-94c5-4e50-96a5-46bdc28ac846.png) 
+![sidebar](http://ww4.sinaimg.cn/large/006tNc79ly1g4fqqwslwuj30i00p2aae.jpg)
