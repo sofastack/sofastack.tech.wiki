@@ -12,11 +12,11 @@ projects: [
 ]
 ```
 
-- title：guide 的标题
-- description：简介
-- index：显示在 Guide 页面的远程文件地址
-- github：在 sofastack-guides 组织中的地址
-- projects：使用的开源组件
+- [必填] title：guide 的标题
+- [必填] description：简介
+- [选填] index：显示在 Guide 页面的远程文件地址
+- [必填] github：在 sofastack-guides 组织中的地址
+- [必填] projects：使用的开源组件
 
 Guide 本身的 `index.md` 中不需要保存正文内容，只需要 front matters 配置即可
 
