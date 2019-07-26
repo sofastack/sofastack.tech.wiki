@@ -1,6 +1,6 @@
 Guide 位于 `content/{zh,en}/guides/`目录下，其中每篇 guide 必须具有的 front matters 配置如下：
 
-```
+```yaml
 title: "使用 SOFAStack 快速构建微服务"
 description: "本指南将基于 SOFAStack 快速构建一个微服务。"
 github: "https://github.com/sofastack-guides/kc-sofastack-demo"
@@ -20,4 +20,4 @@ projects: [
 
 Guide 本身的 `index.md` 中不需要保存正文内容，只需要 front matters 配置即可
 
-因为 Guide 页面的内容是存储在 [sofastack-guides](https://github.com/sofastack-guides) 组织下的，与官网本身代码是分开存储的，所以需要在最后网站发布的时候集成进来。
+因为 Guide 页面的内容是存储在 [sofastack-guides](https://github.com/sofastack-guides) 组织下的，与官网本身代码是分开存储的，所以需要在最后网站发布的时候会被自动集成进来。
